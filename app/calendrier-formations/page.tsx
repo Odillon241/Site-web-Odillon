@@ -8,7 +8,7 @@ import type { Formation } from "@/types/formation"
 const HeaderPro = dynamic(() => import("@/components/layout/header-pro").then(mod => mod.HeaderPro), { ssr: true })
 
 export const metadata = {
-    title: "Calendrier des Formations | Odillon - Ingénierie d'Entreprises",
+    title: "Calendrier des formations | Odillon - Ingénierie d'Entreprises",
     description: "Découvrez le calendrier des sessions de formation professionnelle proposées par le cabinet Odillon au Gabon et inscrivez-vous.",
 }
 

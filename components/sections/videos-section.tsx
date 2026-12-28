@@ -120,7 +120,7 @@ export function VideosSection({
                 </svg>
               </div>
               <p className="text-gray-500 text-sm md:text-base">
-                Les vidéos seront bientôt disponibles
+                Les vidéos seront bientôt disponibles.
               </p>
             </div>
           </div>

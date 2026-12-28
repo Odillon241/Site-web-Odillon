@@ -17,7 +17,7 @@ const faqItems = [
     },
     {
         question: "Quelle est votre zone d'intervention géographique ?",
-        answer: "Basés à Libreville au Gabon, nous intervenons dans toute l'Afrique Centrale et de l'Ouest. Nous accompagnons également des projets à dimension internationale grâce à notre réseau de partenaires."
+        answer: "Basés à Libreville au Gabon, nous intervenons dans toute l'Afrique centrale et de l'Ouest. Nous accompagnons également des projets à dimension internationale grâce à notre réseau de partenaires."
     },
     {
         question: "Combien de temps dure une mission type ?",

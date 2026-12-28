@@ -16,7 +16,7 @@ export function NewsletterSection() {
 
         if (!email || !email.includes('@')) {
             setStatus("error")
-            setMessage("Veuillez entrer un email valide")
+            setMessage("Veuillez saisir une adresse e-mail valide.")
             return
         }
 
@@ -46,7 +46,7 @@ export function NewsletterSection() {
                 }, 5000)
             } else {
                 setStatus("error")
-                setMessage(data.error || "Une erreur est survenue")
+                setMessage(data.error || "Une erreur est survenue.")
 
                 // Reset error after 5 seconds
                 setTimeout(() => {
@@ -86,7 +86,7 @@ export function NewsletterSection() {
                             Restez informé
                         </h2>
                         <p className="mx-auto mt-4 mb-8 max-w-xl text-lg text-gray-600 font-light">
-                            Recevez nos nouveaux articles et nos actualités directement par email.
+                            Recevez nos nouveaux articles et nos actualités directement par e-mail.
                         </p>
 
                         <form onSubmit={handleSubmit} className="mt-8 flex flex-col sm:flex-row gap-3 max-w-lg mx-auto">

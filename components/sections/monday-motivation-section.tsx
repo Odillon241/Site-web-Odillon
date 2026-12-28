@@ -66,7 +66,7 @@ export function MondayMotivationSection({ video, className }: MondayMotivationSe
                 className="bg-odillon-lime/10 text-odillon-teal border-odillon-lime/30 px-4 py-1.5"
               >
                 <Sparkles className="w-3.5 h-3.5 mr-1.5" aria-hidden="true" />
-                Actualite de la semaine
+                Actualité de la semaine
               </Badge>
 
               <h2

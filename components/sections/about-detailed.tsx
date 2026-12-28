@@ -53,7 +53,7 @@ const initialValues = valeurs.map((v) => ({
 }))
 
 export function AboutDetailed() {
-  const [missionTitle, setMissionTitle] = useState("Notre Mission")
+  const [missionTitle, setMissionTitle] = useState("Notre mission")
   const [missionDescription, setMissionDescription] = useState("Notre mission est d'aider les entreprises à renforcer leur efficacité opérationnelle, améliorer leur gouvernance et atteindre leurs objectifs stratégiques.")
   const [values, setValues] = useState<any[]>(initialValues)
   const [video, setVideo] = useState<Video | null>(null)
@@ -323,7 +323,7 @@ export function AboutDetailed() {
               <ul className="grid md:grid-cols-3 gap-6">
                 {[
                   "Expertise locale, standards internationaux",
-                  "Accompagnement sur-mesure",
+                  "Accompagnement sur mesure",
                   "Engagement de résultats"
                 ].map((item, i) => (
                   <li key={i} className="flex items-center gap-3">
@@ -434,7 +434,7 @@ export function AboutDetailed() {
           <div className="text-center mb-16">
             <BlurFade delay={0.1}>
               <h2 className="text-3xl md:text-5xl font-bold text-gray-900 mb-4 font-baskvill italic">
-                Notre Histoire
+                Notre histoire
               </h2>
               <p className="text-gray-600 max-w-2xl mx-auto text-lg">
                 Une croissance constante au service de nos clients.

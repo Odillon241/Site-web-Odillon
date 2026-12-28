@@ -219,7 +219,7 @@ function getFallbackNews(): NewsItem[] {
     },
     {
       id: 'fallback-2',
-      title: "CEMAC : Révision des normes prudentielles pour les établissements bancaires",
+      title: "CEMAC : révision des normes prudentielles pour les établissements bancaires",
       source: "BEAC",
       category: 'finance',
       publishedAt: new Date(now.getTime() - 4 * 3600000).toISOString()
@@ -240,14 +240,14 @@ function getFallbackNews(): NewsItem[] {
     },
     {
       id: 'fallback-5',
-      title: "Zone CEMAC : Croissance économique prévue à 3,2% pour l'année 2026",
+      title: "Zone CEMAC : croissance économique prévue à 3,2 % pour l'année 2026",
       source: "Jeune Afrique",
       category: 'economie',
       publishedAt: new Date(now.getTime() - 10 * 3600000).toISOString()
     },
     {
       id: 'fallback-6',
-      title: "Sommet de l'UA à Addis-Abeba : Focus sur l'intégration économique africaine",
+      title: "Sommet de l'UA à Addis-Abeba : focus sur l'intégration économique africaine",
       source: "RFI Afrique",
       category: 'afrique',
       publishedAt: new Date(now.getTime() - 12 * 3600000).toISOString()

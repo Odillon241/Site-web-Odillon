@@ -104,7 +104,7 @@ export function About() {
               <div className="relative rounded overflow-hidden bg-odillon-teal/5 p-5 md:p-8 border border-gray-200">
                 <div className="space-y-4 md:space-y-6">
                   <div className="bg-white rounded p-4 md:p-6 border border-gray-200">
-                    <h3 className="text-base md:text-lg font-semibold text-gray-900 mb-2 md:mb-3">Notre Mission</h3>
+                    <h3 className="text-base md:text-lg font-semibold text-gray-900 mb-2 md:mb-3">Notre mission</h3>
                     <p className="text-gray-600 text-xs md:text-sm">
                       Accompagner les entreprises dans leur transformation et leur croissance 
                       en apportant des solutions innovantes et personnalisées.

@@ -109,7 +109,7 @@ export function AboutHome() {
         {/* Core Values - Clean Grid */}
         <BlurFade delay={0.5}>
           <div className="text-center mb-8 sm:mb-12">
-            <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-3 sm:mb-4 font-baskvill italic">Nos Valeurs Fondamentales</h3>
+            <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-3 sm:mb-4 font-baskvill italic">Nos valeurs fondamentales</h3>
             <p className="text-gray-500 max-w-3xl mx-auto leading-relaxed">{chapeauValeurs}</p>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">

@@ -219,14 +219,6 @@ export function RiskManagementSection() {
                                     sizes="(max-width: 1024px) 100vw, 600px"
                                 />
                             </div>
-                            
-                            {/* Floating Badge on Image */}
-                            <div className="absolute -bottom-6 -right-6 bg-white p-6 rounded-2xl shadow-xl border border-slate-100 hidden md:block max-w-[200px]">
-                                <p className="text-xs font-bold text-odillon-teal uppercase tracking-widest mb-2">Objectif</p>
-                                <p className="text-sm font-medium text-slate-600 leading-snug">
-                                    Transformer vos vulnérabilités en leviers de performance.
-                                </p>
-                            </div>
                         </div>
                     </BlurFade>
 

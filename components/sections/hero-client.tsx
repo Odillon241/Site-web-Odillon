@@ -113,7 +113,7 @@ export function HeroClient({ images, logos, video }: HeroClientProps) {
               <div className="max-w-xl space-y-3 text-[0.925rem] leading-[1.82] text-slate-600 sm:text-base">
                 <p>
                   <strong className="font-semibold text-odillon-dark">Fondée en mai 2017,</strong>{" "}
-                  ODILLON accompagne les entreprises dans leurs projets de restructuration, les assiste en matière juridique, de structuration organisationnelle, d’accompagnement dans leur développement et dans l’optimisation de la performance.
+                  ODILLON accompagne les entreprises dans leurs projets de restructuration et les assiste en matière juridique, dans leur structuration organisationnelle, dans leur développement et dans l’optimisation de leur performance.
                 </p>
                 <p>
                   Nous concevons et déployons des solutions fiables, innovantes et durables sur mesure, adaptées à vos réalités et à vos besoins spécifiques.

@@ -24,12 +24,12 @@ const expertiseDomains = [
     title: "Amélioration",
     description: "Proposer des solutions idoines.",
     color: "#C4D82E",
-    features: ["Solutions sur-mesure", "Optimisation", "Performance"]
+    features: ["Solutions sur mesure", "Optimisation", "Performance"]
   },
   {
     icon: Target,
     title: "Pertinence",
-    description: "Adapter les besoins du client aux contraintes.",
+    description: "Concilier les besoins du client avec ses contraintes.",
     color: "#00a795",
     features: ["Analyse des besoins", "Adaptation", "Contraintes maîtrisées"]
   }
@@ -46,7 +46,7 @@ export function ExpertiseHome() {
             <BlurFade delay={0.1}>
               <div className="inline-flex items-center space-x-3 text-odillon-teal font-medium mb-8">
                 <span className="w-12 h-[1px] bg-odillon-teal"></span>
-                <span className="uppercase tracking-widest text-sm font-semibold">De 2017 à Nos Jours</span>
+                <span className="uppercase tracking-widest text-sm font-semibold">De 2017 à nos jours</span>
               </div>
             </BlurFade>
 

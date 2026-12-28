@@ -112,7 +112,7 @@ export function PhotosSection({
                 </svg>
               </div>
               <p className="text-gray-500 text-sm md:text-base">
-                Les photos seront bientôt disponibles
+                Les photos seront bientôt disponibles.
               </p>
             </div>
           </div>

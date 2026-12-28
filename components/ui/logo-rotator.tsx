@@ -20,6 +20,7 @@ function LogoItem({ company }: { company: CompanyLogo }) {
           <Image
             src={company.logo_path}
             alt={`${company.name} logo`}
+            unoptimized
             width={120}
             height={80}
             sizes="(max-width: 640px) 70px, (max-width: 768px) 100px, 120px"

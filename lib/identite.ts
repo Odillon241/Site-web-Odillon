@@ -89,7 +89,7 @@ export const presentation = {
  * reconstitué. Le livret reste à corriger sur ce point.
  */
 export const chiffresCles = [
-  { valeur: "2017", legende: "Création du Cabinet, en mai" },
+  { valeur: "2017", legende: "Création du Cabinet en mai" },
   { valeur: "06", legende: "Pôles de compétences pluridisciplinaires" },
   { valeur: "Libreville", legende: "Glass, Gabon — siège du Cabinet" },
 ]

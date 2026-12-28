@@ -67,7 +67,7 @@ const contactInfo: ContactInfo[] = [
   },
   {
     icon: MapPin,
-    title: "Nos Bureaux",
+    title: "Nos bureaux",
     items: [
       { label: "Libreville - Glass (Gabon)" },
     ],
@@ -173,7 +173,7 @@ export function Contact() {
       const result = await response.json()
 
       if (!response.ok) {
-        throw new Error(result.error || 'Une erreur est survenue')
+        throw new Error(result.error || 'Une erreur est survenue.')
       }
 
       setSubmitStatus({

@@ -67,7 +67,7 @@ export const polesProduits: PoleProduits[] = [
   {
     id: "gouvernance",
     titre: "Gouvernance",
-    accroche: "Vous voulez structurer la direction de votre entreprise",
+    accroche: "Vous voulez structurer la direction de votre entreprise ?",
     couleur: "#00a795",
     icone: "Landmark",
     groupes: [
@@ -85,7 +85,7 @@ export const polesProduits: PoleProduits[] = [
   {
     id: "ressources-humaines",
     titre: "Administration RH",
-    accroche: "Vous voulez recruter, rémunérer et faire grandir vos équipes",
+    accroche: "Vous voulez recruter, rémunérer et faire grandir vos équipes ?",
     couleur: "#C4D82E",
     icone: "Users",
     groupes: [
@@ -106,7 +106,7 @@ export const polesProduits: PoleProduits[] = [
   {
     id: "juridique",
     titre: "Juridique",
-    accroche: "Vous voulez sécuriser vos contrats et votre conformité",
+    accroche: "Vous voulez sécuriser vos contrats et votre conformité ?",
     couleur: "#C4D82E",
     icone: "Scale",
     groupes: [
@@ -137,7 +137,7 @@ export const polesProduits: PoleProduits[] = [
   {
     id: "entrepreneuriat",
     titre: "Entrepreneuriat",
-    accroche: "Notre accompagnement en trois modules : structurer, créer, développer",
+    accroche: "Notre accompagnement en trois modules : structurer, créer, développer.",
     couleur: "#00a795",
     icone: "Rocket",
     badge: "3 modules",
@@ -277,7 +277,7 @@ export const polesProduits: PoleProduits[] = [
           alt: "Tableau de bord affichant la progression de l'activité",
         },
         description: [
-          "GROW est un module d'accompagnement opérationnel et stratégique, au cours de laquelle le cabinet ne se limite plus au conseil : il accompagne concrètement l'entrepreneur dans la mise en œuvre de sa stratégie de développement.",
+          "GROW est un module d'accompagnement opérationnel et stratégique, au cours duquel le Cabinet ne se limite plus au conseil : il accompagne concrètement l'entrepreneur dans la mise en œuvre de sa stratégie de développement.",
         ],
         produits: [],
         sections: [
@@ -307,7 +307,7 @@ export const polesProduits: PoleProduits[] = [
   {
     id: "formation",
     titre: "Formation",
-    accroche: "Mallet Consulting : notre partenaire formation",
+    accroche: "Mallet Consulting, notre partenaire formation.",
     couleur: "#C4D82E",
     icone: "GraduationCap",
     badge: "Catalogue 2026-2027",

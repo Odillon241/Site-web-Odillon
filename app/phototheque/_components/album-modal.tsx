@@ -128,7 +128,7 @@ export function AlbumModal({ album, onClose, onPhotoClick }: AlbumModalProps) {
               {album.photos.length === 0 && (
                 <div className="flex flex-col items-center justify-center h-full py-20 text-gray-400">
                   <Camera className="w-12 h-12 mb-3 opacity-30" />
-                  <p className="text-sm">Cet album est vide</p>
+                  <p className="text-sm">Cet album est vide.</p>
                 </div>
               )}
             </div>

@@ -483,7 +483,7 @@ export function ProduitsPage() {
           />
         </div>
 
-        <VideosSection title="Témoignages Clients" badge="Témoignages" videos={videosTemoignages} />
+        <VideosSection title="Témoignages clients" badge="Témoignages" videos={videosTemoignages} />
       </div>
     </section>
   )

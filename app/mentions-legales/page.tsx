@@ -17,7 +17,7 @@ export default function MentionsLegalesPage() {
                     <div className="text-center mb-16">
                         <div className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-odillon-teal/10 text-odillon-teal text-sm font-medium mb-6">
                             <Scale className="w-4 h-4" />
-                            <span>Cadre Réglementaire</span>
+                            <span>Cadre réglementaire</span>
                         </div>
                         <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-extrabold tracking-tight text-slate-900 mb-4 sm:mb-6">
                             Mentions <span className="text-odillon-teal">Légales</span>
@@ -41,7 +41,7 @@ export default function MentionsLegalesPage() {
                                             <h2 className="text-2xl font-bold text-slate-900">1. Édition du site</h2>
                                         </div>
                                         <p className="text-slate-600 leading-relaxed mb-6">
-                                            En vertu de la législation en vigueur en République Gabonaise, il est précisé aux utilisateurs du site internet <strong>https://www.odillon.fr</strong> l&apos;identité des différents intervenants dans le cadre de sa réalisation et de son suivi :
+                                            En vertu de la législation en vigueur en République gabonaise, il est précisé aux utilisateurs du site internet <strong>https://www.odillon.fr</strong> l&apos;identité des différents intervenants dans le cadre de sa réalisation et de son suivi :
                                         </p>
                                         <div className="grid sm:grid-cols-2 gap-6 bg-slate-50/50 p-6 rounded-lg border border-slate-100">
                                             <div className="space-y-1">
@@ -49,8 +49,8 @@ export default function MentionsLegalesPage() {
                                                 <p className="text-slate-800 font-semibold italic">Odillon - Ingénierie d&apos;Entreprises</p>
                                             </div>
                                             <div className="space-y-1">
-                                                <p className="text-xs font-bold uppercase tracking-wider text-slate-400">Siège Social</p>
-                                                <p className="text-slate-800">BP- 13262 Libreville, Gabon</p>
+                                                <p className="text-xs font-bold uppercase tracking-wider text-slate-400">Siège social</p>
+                                                <p className="text-slate-800">BP 13262 Libreville, Gabon</p>
                                             </div>
                                             <div className="space-y-1">
                                                 <p className="text-xs font-bold uppercase tracking-wider text-slate-400">Contact</p>
@@ -81,7 +81,7 @@ export default function MentionsLegalesPage() {
                                                 Odillon est propriétaire des droits de propriété intellectuelle et détient les droits d&apos;usage sur tous les éléments accessibles sur le site internet, notamment les textes, images, graphismes, logos, vidéos, architecture, icônes et sons.
                                             </p>
                                             <p>
-                                                Toute reproduction, représentation, modification, publication, adaptation de tout ou partie des éléments du site, quel que soit le moyen ou le procédé utilisé, est interdite, sauf autorisation écrite préalable de Odillon.
+                                                Toute reproduction, représentation, modification, publication, adaptation de tout ou partie des éléments du site, quel que soit le moyen ou le procédé utilisé, est interdite, sauf autorisation écrite préalable d&apos;Odillon.
                                             </p>
                                         </div>
                                     </section>
@@ -102,7 +102,7 @@ export default function MentionsLegalesPage() {
                                                     href="/politique-confidentialite"
                                                     className="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-odillon-teal text-white text-sm font-bold hover:bg-odillon-teal/90 transition-all shadow-lg shadow-odillon-teal/20"
                                                 >
-                                                    Voir la Politique de Confidentialité
+                                                    Voir la politique de confidentialité
                                                 </Link>
                                             </div>
                                         </div>

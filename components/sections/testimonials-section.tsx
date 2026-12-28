@@ -30,7 +30,7 @@ interface TestimonialsSectionProps {
 export function TestimonialsSection({
     page,
     section,
-    title = "Témoignages Clients",
+    title = "Témoignages clients",
     badge = "Avis",
     className = "",
     limit

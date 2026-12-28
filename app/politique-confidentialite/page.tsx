@@ -44,7 +44,7 @@ export default function PolitiqueConfidentialitePage() {
                                                     Odillon, cabinet d&apos;ingénierie d&apos;entreprises basé à Libreville, Gabon, accorde une importance capitale à la protection de la vie privée et des données à caractère personnel de ses utilisateurs.
                                                 </p>
                                                 <div className="mt-4 p-4 bg-slate-50 rounded-lg border border-slate-100 text-sm italic text-slate-500">
-                                                    Conformément à la Loi n° 001-2011 du 25 septembre 2011 relative à la protection des données à caractère personnel en République Gabonaise.
+                                                    Conformément à la Loi n° 001-2011 du 25 septembre 2011 relative à la protection des données à caractère personnel en République gabonaise.
                                                 </div>
                                             </div>
                                         </div>
@@ -63,7 +63,7 @@ export default function PolitiqueConfidentialitePage() {
                                                 <div className="grid sm:grid-cols-2 gap-4">
                                                     {[
                                                         { label: "Identité", desc: "Nom complet", icon: UserCheck },
-                                                        { label: "Contact", desc: "Email & Téléphone", icon: Eye },
+                                                        { label: "Contact", desc: "E-mail et téléphone", icon: Eye },
                                                         { label: "Professionnel", desc: "Nom de l'entreprise", icon: Building },
                                                         { label: "Message", desc: "Objet de la demande", icon: Search }
                                                     ].map((item, i) => (
@@ -114,7 +114,7 @@ export default function PolitiqueConfidentialitePage() {
                                             <div className="w-12 h-12 rounded-lg bg-odillon-teal/10 flex items-center justify-center text-odillon-teal flex-shrink-0">
                                                 <UserCheck className="w-6 h-6" />
                                             </div>
-                                            <h2 className="self-center text-2xl font-bold text-slate-900">4. Vos Droits</h2>
+                                            <h2 className="self-center text-2xl font-bold text-slate-900">4. Vos droits</h2>
                                             <div className="col-start-2 mt-4">
                                                 <div className="grid gap-4 sm:grid-cols-2 mb-8">
                                                     {[
@@ -136,7 +136,7 @@ export default function PolitiqueConfidentialitePage() {
                                                     </p>
                                                     <address className="not-italic text-sm space-y-1">
                                                         <p className="font-bold">Odillon - DPO</p>
-                                                        <p>BP- 13262 Libreville, Gabon</p>
+                                                        <p>BP 13262 Libreville, Gabon</p>
                                                         <p>Email : <a href="mailto:contact@odillon.fr" className="underline hover:text-odillon-lime transition-colors">contact@odillon.fr</a></p>
                                                     </address>
                                                 </div>
