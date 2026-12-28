@@ -112,7 +112,7 @@ export function HeroClient({ images, logos, video }: HeroClientProps) {
             <FadeIn delay={0.37} direction="up">
               <div className="max-w-xl space-y-3 text-[0.925rem] leading-[1.82] text-slate-600 sm:text-base">
                 <p>
-                  <strong className="font-semibold text-odillon-dark">Fondée en mai 2017,</strong>{" "}
+                  <strong className="font-semibold text-odillon-dark">Fondée en 2017,</strong>{" "}
                   ODILLON accompagne les entreprises dans leurs projets de restructuration et les assiste en matière juridique, dans leur structuration organisationnelle, dans leur développement et dans l’optimisation de leur performance.
                 </p>
                 <p>

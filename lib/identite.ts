@@ -74,7 +74,7 @@ export const chapeauValeurs =
 /** Présentation du Cabinet (livret §2.1 « Qui sommes-nous ? »). */
 export const presentation = {
   accroche:
-    "Créée en mai 2017, la Société ODILLON est un Cabinet d'ingénierie d'entreprises implanté à Libreville, au Gabon, spécialisé dans le conseil, l'audit et la gouvernance.",
+    "Créée en 2017, la Société ODILLON est un Cabinet d'ingénierie d'entreprises implanté à Libreville, au Gabon, spécialisé dans le conseil, l'audit et la gouvernance.",
   mission:
     "Nous accompagnons les organisations publiques et privées dans l'amélioration de leurs performances, le renforcement de leur conformité et la structuration de leur gouvernance.",
   citation:
@@ -89,9 +89,9 @@ export const presentation = {
  * reconstitué. Le livret reste à corriger sur ce point.
  */
 export const chiffresCles = [
-  { valeur: "2017", legende: "Création du Cabinet en mai" },
+  { valeur: "2017", legende: "Création du Cabinet" },
   { valeur: "06", legende: "Pôles de compétences pluridisciplinaires" },
-  { valeur: "Libreville", legende: "Glass, Gabon — siège du Cabinet" },
+  { valeur: "Libreville", legende: "Gabon — siège du Cabinet" },
 ]
 
 /* ── Organigramme ───────────────────────────────────────────────────────────

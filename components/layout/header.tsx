@@ -72,11 +72,11 @@ export function Header() {
           {/* Contact Info & CTA */}
           <div className="hidden lg:flex lg:items-center lg:space-x-4">
             <a
-              href="tel:+24111747574"
+              href="tel:+241011783627"
               className="flex items-center text-sm text-gray-600 hover:text-odillon-teal transition-colors"
             >
               <Phone className="w-4 h-4 mr-2" />
-              +241 11 74 75 74
+              +241 011 78 36 27
             </a>
             <Button
               asChild
@@ -128,11 +128,11 @@ export function Header() {
               ))}
               <div className="pt-4 border-t border-gray-200 mt-4 space-y-3">
                 <a
-                  href="tel:+24111747574"
+                  href="tel:+241011783627"
                   className="flex items-center px-4 py-2 text-sm text-gray-600 hover:text-odillon-teal transition-colors rounded-md hover:bg-gray-50"
                 >
                   <Phone className="w-4 h-4 mr-3 flex-shrink-0" />
-                  <span className="break-all">+241 11 74 75 74</span>
+                  <span className="break-all">+241 011 78 36 27</span>
                 </a>
                 <a
                   href="mailto:contact@odillon.fr"

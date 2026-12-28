@@ -82,7 +82,7 @@ function ProgrammePhases({ pole }: { pole: PoleProduits }) {
 
   return (
     <div>
-      <div role="tablist" aria-label="Modules de l'accompagnement" className="relative grid grid-cols-3 gap-2 sm:gap-3">
+      <div role="tablist" aria-label="Parcours de l'accompagnement" className="relative grid grid-cols-3 gap-2 sm:gap-3">
         {/* Fil reliant les étapes, derrière les onglets. */}
         <span aria-hidden="true" className="absolute inset-x-[16%] top-1/2 hidden h-px bg-odillon-teal/20 sm:block" />
         {phases.map((phase, i) => {
@@ -145,7 +145,7 @@ function ProgrammePhases({ pole }: { pole: PoleProduits }) {
               <p className="text-[11px] font-bold uppercase tracking-widest text-odillon-teal">
                 {phase.etape} · {phase.verbe}
               </p>
-              <h3 className="mt-1 font-baskvill text-2xl italic text-odillon-dark md:text-3xl">Offre {phase.titre}</h3>
+              <h3 className="mt-1 font-baskvill text-2xl italic text-odillon-dark md:text-3xl">{phase.titre}</h3>
               {phase.finalite && <p className="mt-1 text-sm font-medium text-gray-500">{phase.finalite}</p>}
               {phase.description?.map((paragraphe) => (
                 <p key={paragraphe.slice(0, 40)} className="mt-3 text-[0.95rem] leading-relaxed text-gray-700">
@@ -181,7 +181,7 @@ function ProgrammePhases({ pole }: { pole: PoleProduits }) {
           {phase.livrables && (
             <>
               <h4 className="mb-4 mt-10 text-[11px] font-bold uppercase tracking-widest text-odillon-dark/70">
-                Livrables · à l&apos;issue de ce module, le promoteur dispose de
+                Livrables · à l&apos;issue de ce parcours, le promoteur dispose de
               </h4>
               <ol className="grid gap-3 sm:grid-cols-2">
                 {phase.livrables.map((livrable, l) => (
@@ -407,7 +407,6 @@ export function ProduitsPage() {
                         <span className="block font-baskvill text-xl italic leading-tight text-gray-900 md:text-2xl">
                           {pole.titre}
                         </span>
-                        <span className="mt-1 block text-sm font-normal text-gray-500">{pole.accroche}</span>
                       </span>
                     </span>
                     <span className="hidden shrink-0 rounded-full bg-gray-50 px-3 py-1 text-xs font-medium tabular-nums text-gray-500 sm:inline-flex">
@@ -475,7 +474,7 @@ export function ProduitsPage() {
 
         <div className="relative left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] w-screen">
           <CtaBanner
-            title="Un projet en tête ?"
+            title="Une idée de projet ?"
             description="Un premier échange de 30 minutes pour vous orienter vers les produits adaptés à votre situation."
             buttonText="Prendre rendez-vous"
             buttonHref="/rendez-vous"

@@ -16,9 +16,9 @@ export type SectionServices = {
 
 export type GroupeProduits = {
   titre?: string
-  // Étape d'un programme en plusieurs modules (« Module 1 »…).
+  // Étape d'un programme en plusieurs parcours (« Parcours 1 »…).
   etape?: string
-  // Verbe court du sélecteur de module (« Créer ») et finalité en une ligne.
+  // Verbe court du sélecteur de parcours (« Créer ») et finalité en une ligne.
   verbe?: string
   finalite?: string
   illustration?: Illustration
@@ -137,14 +137,14 @@ export const polesProduits: PoleProduits[] = [
   {
     id: "entrepreneuriat",
     titre: "Entrepreneuriat",
-    accroche: "Notre accompagnement en trois modules : structurer, créer, développer.",
+    accroche: "Notre accompagnement en trois parcours : structurer, créer, développer.",
     couleur: "#00a795",
     icone: "Rocket",
-    badge: "3 modules",
+    badge: "3 parcours",
     groupes: [
       {
-        titre: "PROJECT",
-        etape: "Module 1",
+        titre: "Odillon Project",
+        etape: "Parcours 1",
         verbe: "Structurer",
         finalite: "Concevoir et structurer le projet",
         illustration: {
@@ -152,7 +152,7 @@ export const polesProduits: PoleProduits[] = [
           alt: "Équipe organisant ses priorités sur un tableau de notes adhésives",
         },
         description: [
-          "L'offre PROJECT accompagne le porteur de projet dans la conception et la structuration de son idée, avant tout engagement : le projet est analysé, chiffré et organisé pour être prêt à devenir une entreprise.",
+          "Le parcours Odillon Project accompagne le porteur de projet dans la conception et la structuration de son idée, avant tout engagement : le projet est analysé, chiffré et organisé pour être prêt à devenir une entreprise.",
         ],
         produits: [
           "Analyse du projet",
@@ -164,8 +164,8 @@ export const polesProduits: PoleProduits[] = [
         resultat: "Préparer son projet : une idée analysée, structurée et chiffrée, prête à devenir une entreprise.",
       },
       {
-        titre: "START",
-        etape: "Module 2",
+        titre: "Odillon Start",
+        etape: "Parcours 2",
         verbe: "Créer",
         finalite: "Création, lancement et démarrage de l'activité",
         illustration: {
@@ -173,7 +173,7 @@ export const polesProduits: PoleProduits[] = [
           alt: "Porteur de projet annotant son plan d'affaires à côté d'un ordinateur",
         },
         description: [
-          "L'offre START accompagne le promoteur dans le passage du projet à la réalité entrepreneuriale. Elle vise à concrétiser le projet préalablement structuré, à mettre en place les conditions nécessaires au démarrage de l'activité et à sécuriser les premiers mois d'exploitation.",
+          "Le parcours Odillon Start accompagne le promoteur dans le passage du projet à la réalité entrepreneuriale. Il vise à concrétiser le projet préalablement structuré, à mettre en place les conditions nécessaires au démarrage de l'activité et à sécuriser les premiers mois d'exploitation.",
           "L'objectif est de permettre à l'entrepreneur de démarrer son activité dans un cadre juridique, administratif, organisationnel et financier maîtrisé.",
         ],
         produits: [],
@@ -268,8 +268,8 @@ export const polesProduits: PoleProduits[] = [
         resultat: "Passer du projet à l'entreprise : créer, installer, lancer et réussir les premiers pas de son activité.",
       },
       {
-        titre: "GROW",
-        etape: "Module 3",
+        titre: "Odillon Grow",
+        etape: "Parcours 3",
         verbe: "Développer",
         finalite: "Consolider et développer l'activité",
         illustration: {
@@ -277,12 +277,12 @@ export const polesProduits: PoleProduits[] = [
           alt: "Tableau de bord affichant la progression de l'activité",
         },
         description: [
-          "GROW est un module d'accompagnement opérationnel et stratégique, au cours duquel le Cabinet ne se limite plus au conseil : il accompagne concrètement l'entrepreneur dans la mise en œuvre de sa stratégie de développement.",
+          "Odillon Grow est un parcours d'accompagnement opérationnel et stratégique, au cours duquel le Cabinet ne se limite plus au conseil : il accompagne concrètement l'entrepreneur dans la mise en œuvre de sa stratégie de développement.",
         ],
         produits: [],
         sections: [
           {
-            titre: "Les quatre dimensions de GROW",
+            titre: "Les quatre dimensions d'Odillon Grow",
             produits: [
               "G – Growth : accélérer la croissance",
               "R – Restructuring : renforcer et structurer l'organisation",

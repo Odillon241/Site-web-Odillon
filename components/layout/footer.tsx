@@ -28,11 +28,7 @@ export function Footer() {
           <ul className="space-y-3 text-white/85">
             <li className="flex items-start gap-3">
               <Phone className="mt-0.5 size-4 shrink-0 text-odillon-lime" aria-hidden="true" />
-              <span>
-                <a href="tel:+24111747574" className="transition-colors hover:text-odillon-lime">+241 11 74 75 74</a>
-                <span className="text-white/40"> · </span>
-                <a href="tel:+24174759515" className="transition-colors hover:text-odillon-lime">+241 74 75 95 15</a>
-              </span>
+              <a href="tel:+241011783627" className="transition-colors hover:text-odillon-lime">+241 011 78 36 27</a>
             </li>
             <li className="flex items-start gap-3">
               <Mail className="mt-0.5 size-4 shrink-0 text-odillon-lime" aria-hidden="true" />
@@ -42,7 +38,7 @@ export function Footer() {
             </li>
             <li className="flex items-start gap-3">
               <MapPin className="mt-0.5 size-4 shrink-0 text-odillon-lime" aria-hidden="true" />
-              <span>Glass, Libreville · BP 13262, Gabon</span>
+              <span>Libreville · BP 13262, Gabon</span>
             </li>
           </ul>
         </div>

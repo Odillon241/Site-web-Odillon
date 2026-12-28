@@ -254,7 +254,7 @@ function generateConfirmationEmailHTML(data: ContactFormData): string {
                   <strong>Besoin d'une réponse urgente ?</strong>
                 </p>
                 <p style="font-size: 14px; color: #6B7280; margin: 0 0 8px;">
-                  Téléphone : <a href="tel:+24111747574" style="color: #00a795; text-decoration: none;">+241 11 74 75 74</a>
+                  Téléphone : <a href="tel:+241011783627" style="color: #00a795; text-decoration: none;">+241 011 78 36 27</a>
                 </p>
                 <p style="font-size: 14px; color: #6B7280; margin: 0 0 8px;">
                   Email : <a href="mailto:contact@odillon.fr" style="color: #00a795; text-decoration: none;">contact@odillon.fr</a>

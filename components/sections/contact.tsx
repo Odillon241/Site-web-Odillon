@@ -41,8 +41,7 @@ const contactInfo: ContactInfo[] = [
     icon: Phone,
     title: "Téléphone",
     items: [
-      { label: "+241 11 74 75 74", link: "tel:+24111747574" },
-      { label: "+241 74 75 95 15", link: "tel:+24174759515" },
+      { label: "+241 011 78 36 27", link: "tel:+241011783627" },
     ],
     description: "Du lundi au vendredi, 8h-16h30"
   },
@@ -69,7 +68,7 @@ const contactInfo: ContactInfo[] = [
     icon: MapPin,
     title: "Nos bureaux",
     items: [
-      { label: "Libreville - Glass (Gabon)" },
+      { label: "Libreville (Gabon)" },
     ],
     description: ""
   }
@@ -219,7 +218,7 @@ export function Contact() {
                 pendant les heures d'ouverture.
               </p>
               <a
-                href="tel:+24111747574"
+                href="tel:+241011783627"
                 className="mt-7 inline-flex items-center gap-2 rounded-md border border-odillon-teal/30 px-4 py-3 text-sm font-semibold text-odillon-teal transition-colors hover:bg-odillon-teal/[0.06] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-odillon-teal"
               >
                 <Phone className="w-4 h-4" />
@@ -608,13 +607,10 @@ export function Contact() {
                     <div className="border-t border-gray-100 pt-3.5">
                       <p className="flex items-center gap-2 text-xs text-gray-500 mb-1.5">
                         <Phone className="w-3.5 h-3.5 text-odillon-teal flex-shrink-0" />
-                        Numéros officiels
+                        Numéro officiel
                       </p>
-                      <a href="tel:+24111747574" className="-mx-2 block rounded-md px-2 py-3 text-sm font-medium text-gray-800 hover:bg-odillon-teal/[0.06] hover:text-odillon-teal transition-colors">
-                        +241 11 74 75 74
-                      </a>
-                      <a href="tel:+24174759515" className="-mx-2 block rounded-md px-2 py-3 text-sm font-medium text-gray-800 hover:bg-odillon-teal/[0.06] hover:text-odillon-teal transition-colors">
-                        +241 74 75 95 15
+                      <a href="tel:+241011783627" className="-mx-2 block rounded-md px-2 py-3 text-sm font-medium text-gray-800 hover:bg-odillon-teal/[0.06] hover:text-odillon-teal transition-colors">
+                        +241 011 78 36 27
                       </a>
                     </div>
                   </div>
